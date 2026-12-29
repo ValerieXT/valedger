@@ -1,4 +1,4 @@
-const VERSION = 'b2855fccaa61', FILES = ["./","./icon.svg","./icon-180.png","./icon-512.png","./manifest.webmanifest","./assets/index-CTe0NVMg.js","./assets/ocr-DQ0c8Wuc.js","./assets/src-D0ShVfS1.js","./assets/archivo-extra-wdth-normal-BQFh15pT.woff2","./assets/archivo-latin-ext-wdth-normal-DoIm6L5f.woff2","./assets/archivo-latin-wdth-normal-BiZWqQLQ.woff2","./assets/archivo-vietnamese-wdth-normal-C1wPPP73.woff2","./assets/index-CyDKXC4l.css"]
+const VERSION = 'c53ad941ef05', FILES = ["./","./icon.svg","./icon-180.png","./icon-512.png","./manifest.webmanifest","./assets/index-C7FOYXO6.js","./assets/index.esm-C3_w8Uu9.js","./assets/index.esm-DVcXc3jS.js","./assets/index.esm-eQ0In2Ff.js","./assets/ocr-NcNAGUbD.js","./assets/src-B5IRPilw.js","./assets/archivo-extra-wdth-normal-BQFh15pT.woff2","./assets/archivo-latin-ext-wdth-normal-DoIm6L5f.woff2","./assets/archivo-latin-wdth-normal-BiZWqQLQ.woff2","./assets/archivo-vietnamese-wdth-normal-C1wPPP73.woff2","./assets/index-BKJshKoj.css"]
 // vite.config.js puts VERSION and FILES above this line.
 const APP = `valedger-${VERSION}`, OCR = 'valedger-ocr'
 

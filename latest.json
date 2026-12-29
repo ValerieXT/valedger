@@ -1,7 +1,7 @@
 {
-  "version": "0.8.0",
-  "notes": "Tampilan web untuk komputer dan iPhone, halaman Tentang, dan update dari dalam aplikasi.",
-  "size": 21322394,
-  "sha256": "39e561044e3af3e444cd2e1c230ab44118b06b1cead024252ca3b00e2107653b",
-  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.0/Valedger.apk"
+  "version": "0.8.1",
+  "notes": "Masuk dengan Google sudah aktif, dan kartu di halaman masuk versi web sekarang di tengah.",
+  "size": 21801440,
+  "sha256": "c521be891a8cabca44c555b7a2b6c2109fcf1b13cdd16019a00c3e38fe49e49e",
+  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.1/Valedger.apk"
 }
