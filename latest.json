@@ -1,7 +1,7 @@
 {
-  "version": "0.8.2",
-  "notes": "Data contoh dihapus dari Beranda dan Scan struk. Kartu Visa tampil di halaman masuk versi web.",
-  "size": 21799904,
-  "sha256": "4b5bb1bdc0a346cf19a7be3fe19d1c061f5375078d7b3807a1957126b7bc2130",
-  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.2/Valedger.apk"
+  "version": "0.8.3",
+  "notes": "Foto profil bisa diketuk untuk dilihat besar, dan foto baru disimpan lebih tajam.",
+  "size": 21800056,
+  "sha256": "83ca53f9f37229e545c8fc968f3a61f6ba1552692212e80f17c34ea64ae29258",
+  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.3/Valedger.apk"
 }
