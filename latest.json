@@ -1,7 +1,7 @@
 {
-  "version": "0.9.0",
-  "notes": "Sinkron online: hubungkan akun Google, dan catatan kamu sama di semua perangkat secara realtime. Tetap bisa mencatat tanpa internet.",
-  "size": 21977736,
-  "sha256": "1d61f218e19ca5802a64002c532383c733116fc8a55b3901da98617b84829ccd",
-  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.9.0/Valedger.apk"
+  "version": "0.9.1",
+  "notes": "Scan struk di web jauh lebih akurat, dan form hasil scan lebih rapi: daftar barang terbuka saat panahnya diketuk.",
+  "size": 21978584,
+  "sha256": "e634c2febb4ed4fcf00fd587600e779b4e9256ca3c48197cacd79c529a62cfb5",
+  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.9.1/Valedger.apk"
 }
