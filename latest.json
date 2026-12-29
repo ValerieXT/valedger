@@ -1,7 +1,7 @@
 {
-  "version": "0.8.1",
-  "notes": "Masuk dengan Google sudah aktif, dan kartu di halaman masuk versi web sekarang di tengah.",
-  "size": 21801440,
-  "sha256": "c521be891a8cabca44c555b7a2b6c2109fcf1b13cdd16019a00c3e38fe49e49e",
-  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.1/Valedger.apk"
+  "version": "0.8.2",
+  "notes": "Data contoh dihapus dari Beranda dan Scan struk. Kartu Visa tampil di halaman masuk versi web.",
+  "size": 21799904,
+  "sha256": "4b5bb1bdc0a346cf19a7be3fe19d1c061f5375078d7b3807a1957126b7bc2130",
+  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.2/Valedger.apk"
 }
