@@ -1,7 +1,7 @@
 {
-  "version": "0.8.3",
-  "notes": "Foto profil bisa diketuk untuk dilihat besar, dan foto baru disimpan lebih tajam.",
-  "size": 21800056,
-  "sha256": "83ca53f9f37229e545c8fc968f3a61f6ba1552692212e80f17c34ea64ae29258",
-  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.8.3/Valedger.apk"
+  "version": "0.9.0",
+  "notes": "Sinkron online: hubungkan akun Google, dan catatan kamu sama di semua perangkat secara realtime. Tetap bisa mencatat tanpa internet.",
+  "size": 21977736,
+  "sha256": "1d61f218e19ca5802a64002c532383c733116fc8a55b3901da98617b84829ccd",
+  "url": "https://github.com/ValerieXT/valedger/releases/download/v0.9.0/Valedger.apk"
 }
